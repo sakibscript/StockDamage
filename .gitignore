@@ -1,0 +1,22 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio / VS Code files
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.vscode/
+
+# EF Migrations (optional, if you don't want migration files)
+# Migrations/
+
+# Database files (if you use LocalDB)
+*.mdf
+*.ldf
+
+# NuGet packages
+*.nupkg
+packages/
